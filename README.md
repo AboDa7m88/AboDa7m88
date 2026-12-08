@@ -1,5 +1,5 @@
 <div align="center">
-  
+
 <img src="./Da7m.png" width="200" />
 
 # Hi 👋, I'm Abdelrahman Mostafa
@@ -7,9 +7,6 @@
 ### Front-End Developer 💻
 
 Building responsive, user-friendly web experiences with modern front-end technologies.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-salem88/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AboDa7m88)
 
 </div>
 
@@ -41,15 +38,16 @@ Building responsive, user-friendly web experiences with modern front-end technol
 
 ## 📫 Connect with Me
 
-<div align="left">
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdelrahman%20Mostafa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-salem88/)
-
 [![GitHub](https://img.shields.io/badge/GitHub-AboDa7m88-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AboDa7m88)
 
 </div>
 
----
+
+
+<div align="center">
 
 
 
