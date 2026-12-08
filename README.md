@@ -24,7 +24,7 @@ Building responsive, user-friendly web experiences with modern front-end technol
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,angular,astro,tailwind,bootstrap,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,figma,react,angular,astro,tailwind,bootstrap,git,github)](https://skillicons.dev)
 
 </div>
 
